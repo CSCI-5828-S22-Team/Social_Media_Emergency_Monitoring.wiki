@@ -8,6 +8,7 @@ In order to build this system we are using a number of tools, as illustrated bel
 ### Back-end:
 * AmazonAWS
 * PostgreSQL
+* Python 
 
 ### Deployment
 * AmazonAWS
