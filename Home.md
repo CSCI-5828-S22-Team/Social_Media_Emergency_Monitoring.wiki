@@ -1,5 +1,4 @@
-## CSCI 5828-001: Foundations of Software Engineering
-### Team JRPR
+## CSCI 5828-001: Foundations of Software Engineering (Team JRPR)
 ### Team members:
 1. Parker Morris 
 2. Rawshon Ferdaws
