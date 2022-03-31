@@ -12,7 +12,7 @@ In order to manage user stories and the smaller associated tasks, we are maintai
 ### Deadlines set for upcoming tasks
 #### Week 1 (April 1-9)
 * Build database
-* Start EDA
+* Start EDA, Feature Engineering
 * Begin data modeling
 * Refine data collection 
 * Begin front-end development
