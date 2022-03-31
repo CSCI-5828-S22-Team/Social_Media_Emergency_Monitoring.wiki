@@ -1,0 +1,38 @@
+In order to manage user stories and the smaller associated tasks, we are maintaining [Pivotal Tracker Link](https://www.pivotaltracker.com/n/projects/2557033).
+
+### Tasks implemented so far:
+* Decided on tools
+* Overall architecture
+* Task assignments
+* Communication systems
+* Iteration deadlines
+* Set up codebase
+* Initial data collection 
+
+### Deadlines set for upcoming tasks
+#### Week 1 (April 1-9)
+* Build database
+* Start EDA
+* Begin data modeling
+* Refine data collection 
+* Begin front-end development
+
+#### Week 2 (April 10-16)
+* EDA data modeling testing
+* Data collection testing 
+* Front-end prototype
+* Build login system
+* Set up user alerts via email 
+
+#### Week 3 (April 17-23)
+* Finalize front-end
+* Connect front-end and back-end
+* Leaving extra time this week for unexpected hurdles
+
+#### Week 4 (April 24-26)
+* Graphing
+* Major full-system testing
+* Adding user history
+
+#### April 27th - Project Done
+* Present before the class our finished 
