@@ -1,4 +1,6 @@
-In order to manage user stories and the smaller associated tasks, we are maintaining [Pivotal Tracker Link](https://www.pivotaltracker.com/n/projects/2557033). To ensure these tasks are completed on time, we have also set up an [Asana Project](https://app.asana.com/0/1202052999895037/overview).
+In order to manage user stories and the smaller associated tasks, we are maintaining [Pivotal Tracker Link](https://www.pivotaltracker.com/n/projects/2557033). To ensure these tasks are completed on time, we have also set up an [Asana Project](https://app.asana.com/0/1202052999895037/overview). You can join our Asana project to follow our progress [here](https://app.asana.com/share/colorado/emergency-alerting-system/221372384534556/cb3741b01edb6f51336fab7d8fd7306f).
+
+
 
 ### Tasks implemented so far:
 * Decided on tools
