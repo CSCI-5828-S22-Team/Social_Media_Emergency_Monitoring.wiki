@@ -19,7 +19,7 @@ In order to build this system we are using a number of tools, as illustrated bel
 
 ### Data Analysis
 * Jupyter Notebook
-* ML LIBRARY NAME?
+* NLP
 * MODELING TOOLS?
 * IDK?
 
