@@ -20,9 +20,8 @@ In order to build this system we are using a number of tools, as illustrated bel
 
 ### Data Analysis
 * Jupyter Notebook
-* NLP
-* MODELING TOOLS?
-* IDK?
+* NLP Libraries
+* ML Libraries
 
 ### Team Coordination
 * WhatsApp
