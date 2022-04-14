@@ -27,6 +27,7 @@ In order to manage user stories and the smaller associated tasks, we are maintai
 * Build login system 🟠
 * Set up user alerts via email 🟠
 * Finalize front-end 🚫 
+* Front-end testing added 🚫 
 * Connect front-end and back-end 🚫 
 #### Week 4 (April 24-26)
 * Graphing 🚫 
