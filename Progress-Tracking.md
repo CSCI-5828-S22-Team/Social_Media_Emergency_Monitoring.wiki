@@ -24,14 +24,18 @@ In order to manage user stories and the smaller associated tasks, we are maintai
 
 ### Deadlines set for upcoming tasks
 #### Week 3 (April 17-23)
-* Build login system 🚫 (Development ongoing)
-* Set up user alerts via email 🚫 (Development ongoing)
-* Finalize front-end 🚫 (Development ongoing)
-* Connect front-end and back-end 🚫 (Development ongoing)
+* Build login system 🟠
+* Set up user alerts via email 🟠
+* Finalize front-end 🚫 
+* Connect front-end and back-end 🚫 
 #### Week 4 (April 24-26)
-* Graphing 🚫 (Development ongoing)
-* Major full-system testing 🚫 (Development ongoing)
-* Adding user history 🚫 (Development ongoing)
+* Graphing 🚫 
+* Major full-system testing 🚫 
+* Adding user history 🚫 
 #### April 27th - Project Done
 * Present before the class our finished 
 
+
+🟠 = Actively currently developing 
+🚫 = Development ongoing
+✅ = Tast completed
