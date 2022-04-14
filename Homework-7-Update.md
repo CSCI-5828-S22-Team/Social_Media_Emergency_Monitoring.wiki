@@ -1,5 +1,8 @@
 In order to manage user stories and the smaller associated tasks, we are maintaining [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2557033) (Though currently we are past their free trial limit and cannot update this site). You can also see which tasks are complete, in progress, or completed [here](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/wiki/Progress-Tracking). To ensure these tasks are completed on time, we have also set up an [Asana Project](https://app.asana.com/0/1202052999895037/overview). You can join our Asana project to follow our progress [here](https://app.asana.com/share/colorado/emergency-alerting-system/221372384534556/cb3741b01edb6f51336fab7d8fd7306f).
 
+Our burndown chart for this week:
+![image](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/blob/main/images/tracking_week.png)
+
 To summarize the working state of our prototype, along with the recent progress made, generally all pieces of our system work independently but still need to be integrated into a single steam-lined application.
 
 The EDA model and NLP work is being fine-tuned. Much of the exploratory analysis here has been completed (NLP analysis based on word counts, parts of speech, etc. and time series analysis based on tweet frequency, etc.) Still to come is the final binary decision of "emergency" vs "no emergency".
