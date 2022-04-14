@@ -37,5 +37,7 @@ In order to manage user stories and the smaller associated tasks, we are maintai
 
 
 🟠 = Actively currently developing 
+
 🚫 = Development ongoing
+
 ✅ = Tast completed
