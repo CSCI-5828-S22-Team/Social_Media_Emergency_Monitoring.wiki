@@ -46,3 +46,12 @@ In order to manage user stories and the smaller associated tasks, we are maintai
 | ✅      | Task complete   |
 | 🟠      | Currently in development   |
 | 🚫   | Unfinalized / in early stage development      |
+
+### Burndown Chart - 4/14/2022
+Day-
+
+![image](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/blob/main/images/tracking_day.png)
+
+Week-
+
+![image](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/blob/main/images/tracking_week.png)
