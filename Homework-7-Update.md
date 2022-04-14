@@ -13,6 +13,6 @@ The front-end system has largely been built with python/Flask, though still need
 
 The back-end system has not yet been finalized, and is listed for completion during our next cycle of tasks. However, we have created our database, which communicated with our front-end system and allows for dynamic acquisition of stored information.
 
-To read more about our tests, please refer to the `README.md` located in the `tests` directory of our repo [here](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/tree/main/tests).
+To read more about our tests, please refer to the `README.md` located in the `tests` directory of our repo [here](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/tree/main/tests). Or our `Tests` wiki page [here](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/wiki/Tests), which will be updated as more tests become available in the coming weeks. Next week we hope to add tests to our front-end system, but we are holding off posting those to Github until our application is persistently hosted.
 
 ![Example test output](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/blob/main/images/test_out.png)
