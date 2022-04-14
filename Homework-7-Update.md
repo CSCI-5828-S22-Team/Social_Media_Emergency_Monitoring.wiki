@@ -4,6 +4,9 @@ To summarize the working state of our prototype, along with the recent progress 
 
 The EDA model and NLP work is being fine-tuned. Much of the exploratory analysis here has been completed (NLP analysis based on word counts, parts of speech, etc. and time series analysis based on tweet frequency, etc.) Still to come is the final binary decision of "emergency" vs "no emergency".
 
+![Time series](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/blob/main/images/time_series.png)
+![Frequency](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/blob/main/images/time_series.png)
+
 The data acquisition has been largely completed. Currently, our application is registered with a Twitter developer account and is able to pull 1,000,000 tweets/month (but no more than 15,000/15 minutes) in accordance with their free academic accounts. Data acquisition is flexible and able to accommodate any learning with ML or NLP which may be introduced at later stages, if time permits. Data acquisition is done with the Twitter API, but a mock API call response and test functions are present in `tests/data_acquisition` and can be run with the `python3 run_tests.py` command.
 
 The front-end system has largely been built with python/Flask, though still needs to be persistently hosted on a platform (This is a key task we have scheduled to implement next week). However, the new user sign up feature is not yet completed, though we are actively working on it presently.
@@ -11,3 +14,5 @@ The front-end system has largely been built with python/Flask, though still need
 The back-end system has not yet been finalized, and is listed for completion during our next cycle of tasks. However, we have created our database, which communicated with our front-end system and allows for dynamic acquisition of stored information.
 
 To read more about our tests, please refer to the `README.md` located in the `tests` directory of our repo [here](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/tree/main/tests).
+
+![Example test output](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/blob/main/images/test_out.png)
