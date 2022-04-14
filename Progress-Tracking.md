@@ -36,8 +36,12 @@ In order to manage user stories and the smaller associated tasks, we are maintai
 * Present before the class our finished 
 
 
-🟠 = Actively currently developing 
 
-🚫 = Development ongoing
 
-✅ = Tast completed
+
+
+| Icon      | Meaning     |
+| :---        |          ---: |
+| ✅      | Task complete   |
+| 🟠      | Currently in development   |
+| 🚫   | Unfinalized / in early stage development      |
