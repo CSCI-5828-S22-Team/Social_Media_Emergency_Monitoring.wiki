@@ -32,14 +32,14 @@ Week-
 
 ### Deadlines set for upcoming tasks
 #### Week 3 (April 17-23)
-* Build login system 🟠
-* Set up user alerts via email 🟠
-* Finalize front-end 🚫 
-* Front-end testing added 🚫 
-* Connect front-end and back-end 🚫 
+* Build login system ✅
+* Set up user alerts via email ✅
+* Finalize front-end ✅
+* Front-end testing added ✅
+* Connect front-end and back-end ✅
 #### Week 4 (April 24-26)
-* Graphing 🚫 
-* Major full-system testing 🚫 
+* Graphing ✅
+* Major full-system testing ✅
 * Adding user history 🚫 
 #### April 27th - Project Done
 * Present before the class our finished 
