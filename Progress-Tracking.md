@@ -1,15 +1,5 @@
 In order to manage user stories and the smaller associated tasks, we are maintaining [Pivotal Tracker Link](https://www.pivotaltracker.com/n/projects/2557033). To ensure these tasks are completed on time, we have also set up an [Asana Project](https://app.asana.com/0/1202052999895037/overview). You can join our Asana project to follow our progress [here](https://app.asana.com/share/colorado/emergency-alerting-system/221372384534556/cb3741b01edb6f51336fab7d8fd7306f).
 
-### Burndown Chart - 4/14/2022
-Day-
-
-![image](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/blob/main/images/tracking_day.png)
-
-Week-
-
-![image](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/blob/main/images/tracking_week.png)
-
-
 ### Tasks implemented so far:
 #### Week 0
 * Decided on tools ✅
@@ -40,7 +30,7 @@ Week-
 #### Week 4 (April 24-26)
 * Graphing ✅
 * Major full-system testing ✅
-* Adding user history 🚫 
+* Adding user alert history 🚫  (Removed from project scope due to time limitations)
 #### April 27th - Project Done
 * Present before the class our finished 
 
@@ -56,5 +46,9 @@ Week-
 | 🚫   | Unfinalized / in early stage development      |
 
 
-Burndown chart from past week:
+Burndown charts from previous weeks:
+Week 2
 ![image](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/blob/main/asana_project_snipit.png)
+Week 3
+![image](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/blob/main/images/tracking_day.png)
+![image](https://github.com/CSCI-5828-S22-Team/Social_Media_Emergency_Monitoring/blob/main/images/tracking_week.png)
