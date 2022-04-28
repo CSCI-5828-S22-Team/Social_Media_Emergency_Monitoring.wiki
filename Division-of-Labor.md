@@ -6,4 +6,4 @@ First our team was divided into subgroups for **Data Collection and Front/Back-e
 
 ## EDA and Modeling
 * Parker - Data Modeling 
-* Rawshon - Exploratory Data Analysis, Feature Engineering
+* Rawshon - Exploratory Data Analysis
