@@ -4,15 +4,21 @@ In order to build this system we are using a number of tools, as illustrated bel
 * Flask
 * Javascript
 * HTML
+* CSS
+* Bootstrap 
 
 ### Back-end:
-* AmazonAWS
 * PostgreSQL
 * Python 
+* Flask 
 
 ### Deployment
-* AmazonAWS
 * Heroku
+
+### Resources in Heroku 
+* Cronjob
+* PostgreSQL
+* CloudAMQP
 
 ### Data Collection
 * Twitter API
